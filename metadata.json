@@ -1,0 +1,6 @@
+{
+  "name": "Rajwadi Restaurant",
+  "description": "Authentic Rajasthani and North Indian pure vegetarian dining in Nellore — featuring Rajwadi Special Thali, Dal Bati Churma, slow-cooked dum biryanis, Jain cuisine, and warm royal hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
